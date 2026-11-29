@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171311">
+<title>I'm Sorry, Pavitra</title>
+<style>
+:root{--bg:#101d22;--paper:#dce6e8;--muted:#9cabb0;--gold:#9fb8c0;--line:#40565d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#203943 0%,#101d22 58%);color:var(--paper);font-family:Georgia,'Times New Roman',serif;line-height:1.8}
+button{font:inherit}.wrap{width:min(760px,100%);margin:auto;padding:0 24px}.hero{min-height:94svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:70px 24px 50px;position:relative;overflow:hidden}
+.eyebrow{font:11px/1.5 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(42px,10vw,76px);font-weight:400;line-height:1.08;margin:28px 0 18px;letter-spacing:-.04em}
+.hero p{max-width:440px;color:var(--muted);font-size:17px}
+.rule{width:64px;height:1px;background:var(--gold);margin:28px auto}
+.btn{border:1px solid #58727a;background:transparent;color:var(--paper);padding:12px 22px;border-radius:2px;letter-spacing:.06em;font:12px Arial,sans-serif;text-transform:uppercase;cursor:pointer;transition:.25s}
+.btn:hover{background:#29434b;border-color:var(--gold)}
+.music{position:fixed;z-index:5;right:16px;top:16px;background:#172a31eF;border:1px solid #58727a;color:var(--paper);border-radius:30px;padding:9px 13px;font:11px Arial,sans-serif;letter-spacing:.08em;cursor:pointer;backdrop-filter:blur(8px)}
+main{padding-bottom:90px}.chapter{padding:82px 0;border-top:1px solid #49636a66;scroll-margin-top:50px}
+.num{font:11px Arial,sans-serif;letter-spacing:.25em;color:var(--gold)}
+h2{font-size:clamp(30px,7vw,46px);font-weight:400;line-height:1.2;margin:14px 0 24px}
+.copy{font-size:18px;color:#d4e0e2;max-width:650px}.copy p{margin:0 0 20px}.soft{color:var(--muted)}
+.note{border-left:1px solid var(--gold);padding:4px 0 4px 20px;margin:32px 0;color:#a9c0c6;font-style:italic;font-size:20px}
+.promise{display:grid;gap:14px;margin-top:28px}.promise div{padding:16px 18px;border:1px solid #49636a66;background:#172a31aa;color:#d4e0e2}
+.end{text-align:center;padding:90px 0 40px}.signature{font-style:italic;color:var(--gold);font-size:25px}
+footer{text-align:center;color:#71858b;font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:20px 0 45px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<button class="music" id="musicBtn" aria-label="Turn music on">♫ PLAY SOFT PIANO</button>
+<section class="hero">
+  <div class="eyebrow">A letter from Pavan to Pavitra</div>
+  <h1>Pavitraa,<br><span style="color:#a9c4cb;font-style:italic">I'm sorry.</span></h1>
+  <p>I don't want to hide behind beautiful words. I just want to be honest with you about today.</p>
+  <div class="rule"></div>
+  <button class="btn" onclick="document.querySelector('#one').scrollIntoView({behavior:'smooth'})">Read my letter</button>
+  <div class="soft" style="font:10px Arial,sans-serif;letter-spacing:.18em;margin-top:42px">TAKE YOUR TIME</div>
+</section>
+<main class="wrap">
+<section class="chapter reveal" id="one">
+ <div class="num">01 — WHAT I NEED TO SAY</div><h2>I know I hurt you today.</h2>
+ <div class="copy">
+  <p>Babyy, I honestly don't know how to start this. I'm feeling so bad about today. Not because things didn't go the way I wanted, but because I ended up making you cry.</p>
+  <p>For the past 14 days, I've been trying to stay calm and not make you cry. And today, I lost control again. I overreacted, and I know that was my mistake.</p>
+  <p>I keep thinking that I could have spoken differently. I could have paused, listened and understood instead of letting my emotions decide what came out of my mouth.</p>
+ </div>
+</section>
+<section class="chapter reveal">
+ <div class="num">02 — ABOUT THE MUTTON CONVERSATION</div><h2>That conversation hurt me too.</h2>
+ <div class="copy">
+  <p>When we were talking about mutton, you told me that you don't like people who eat it and that you wouldn't touch someone who does. Then I asked whether you would kiss me even if I ate mutton, and you answered, <strong>“Never.”</strong></p>
+  <p>I won't pretend that answer didn't hurt. I think I was looking for a little affection and reassurance from you, and in that moment I felt rejected. But I also understand that you have your own preferences, and I shouldn't make you feel wrong for them.</p>
+  <p>I should have explained why I felt hurt instead of allowing that feeling to turn into words or a reaction that hurt you too.</p>
+  <p class="note">I wanted reassurance, not an argument. I should have told you that gently.</p>
+ </div>
+</section>
+<section class="chapter reveal">
+ <div class="num">03 — THE FUTURE I WAS ASKING ABOUT</div><h2>Do you know why I asked you that, Pavitraa?</h2>
+ <div class="copy">
+  <p>When I asked you, <strong>"Will I become successful and live all alone in my future?"</strong></p>
+  <p>And you replied, <strong>"Idk daa."</strong></p>
+  <p>Babyy, what does that even mean? Why did you say that?</p>
+  <p>Honestly, I felt hurt. I expected you to say something different. I wanted you to tell me that I wouldn't be alone, that you'd imagine yourself somewhere in that future too.</p>
+  <p>You shouldn't have answered with just an "Idk" when you knew how much that future meant to me. I wish you had understood what I was trying to ask.</p>
+  <p>Because almost everything I'm doing right now is for the beautiful life I dream of having with you.</p>
+  <p>I'm sacrificing my sleep just to study. I'm pushing myself to become successful because I want to give us a better future. I have so many dreams, and I imagine you being part of them.</p>
+  <p>Why would I work this hard just to live alone?</p>
+  <p>I don't want success just for myself, Pavii. I want a life where we can enjoy everything we've been waiting for.</p>
+  <p>But even though your answer hurt me, I know my reaction was wrong. I should have explained my feelings instead of letting them turn into words that hurt you too.</p>
+  <p>I'm really sorry for that, babyy.</p>
+ </div>
+</section>
+<section class="chapter reveal">
+ <div class="num">04 — WHAT I REGRET</div><h2>I'm sorry I made you cry.</h2>
+ <div class="copy">
+  <p>Pavitraa, I don't want you to feel like you have to be careful with every word because you are scared of how I'll react. You should be able to talk to me honestly, even when we disagree.</p>
+  <p>I can't take back what I said today. I can't undo the moment or ask you to pretend it didn't hurt. I can only admit that I was wrong and take your feelings seriously.</p>
+  <p>I'm not saying this to make you feel bad for me or to make you forgive me quickly. I just needed to tell you that I genuinely regret hurting you.</p>
+ </div>
+</section>
+<section class="chapter reveal">
+ <div class="num">05 — WHAT I WANT TO CHANGE</div><h2>Not just words, babyy.</h2>
+ <div class="copy"><p>I don't want to make huge promises tonight and forget them tomorrow. I want to work on the small things that actually matter:</p></div>
+ <div class="promise">
+  <div>I'll pause when I'm angry instead of saying the first thing that comes to mind.</div>
+  <div>I'll explain when something hurts me instead of turning it into an argument.</div>
+  <div>I'll listen to you without trying to win every disagreement.</div>
+  <div>And if I need a little time to calm down, I'll say that respectfully instead of hurting you.</div>
+ </div>
+</section>
+<section class="chapter reveal">
+ <div class="num">06 — ONE LAST THING</div><h2>You matter to me.</h2>
+ <div class="copy">
+  <p>I still care about you deeply, Pavitraa. But I know caring about you should also show in the way I speak to you, especially when I'm upset.</p>
+  <p>I don't expect one website or one letter to fix how today felt. You don't have to reply right away, and you don't have to forgive me before you're ready.</p>
+  <p>I just hope that, with time, I can show you through my actions that I'm learning to handle my feelings better.</p>
+ </div>
+ <div class="end"><div class="rule"></div><div class="signature">I'm really sorry, Pavii.</div><p class="soft" style="margin-top:12px">— Pavan</p></div>
+</section>
+</main>
+<footer>Made with honesty · not as a replacement for changed actions</footer>
+<script>
+// Original 2:24 melancholy piano-and-strings instrumental; loops continuously
+// while the visitor reads. Playback begins only after the visitor presses the button.
+const music = new Audio('regretful-piano.wav');
+music.loop = true;
+music.volume = 0.62;
+const btn = document.getElementById('musicBtn');
+btn.addEventListener('click', async () => {
+  if (music.paused) {
+    try {
+      await music.play();
+      btn.textContent = '♫ PAUSE MUSIC';
+    } catch (e) {
+      btn.textContent = '♫ TAP TO PLAY';
+    }
+  } else {
+    music.pause();
+    btn.textContent = '♫ PLAY PIANO';
+  }
+});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
